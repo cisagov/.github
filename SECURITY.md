@@ -1,4 +1,4 @@
-# Reporting security issues in cisagov
+# Reporting security issues in cisagov #
 
 If you find a potential security issue with a repository in cisagov, review
 that repo's SECURITY.md if available. Otherwise, create a security advisory
