@@ -71,3 +71,4 @@ Uncomment this section if a screenshot is needed.
 <!-- Remove any of the following that do not apply. -->
 
 - [ ] Create a release (necessary if and only if the version was bumped).
+- [ ] Retarget any applicable floating version tags (e.g., `v1`) to the newly published release and keep fully versioned release tags (e.g., `v1.2.3`) immutable.
